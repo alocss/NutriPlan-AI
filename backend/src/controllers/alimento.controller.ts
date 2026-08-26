@@ -37,6 +37,15 @@ export const alimentoController = {
 
   async listar(req: Request, res: Response) {
     const { planoId } = req.params;
+
+    const plano = await prisma.planoAlimentar.findFirst({
+      where: {
+        id: planoId,
+        paciente: { nutricionistaId: req.nutricionista!.id },
+      },
+    });
+    if (!plano) throw new AppError('Plano não encontrado', 404);
+
     const alimentos = await prisma.alimentoSelecionado.findMany({
       where: { planoId },
       orderBy: [{ tipo: 'asc' }, { nome: 'asc' }],

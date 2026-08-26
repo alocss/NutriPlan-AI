@@ -1,0 +1,145 @@
+{
+  "info": {
+    "name": "NutriPlan AI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3001/api" },
+    { "key": "token", "value": "" },
+    { "key": "pacienteId", "value": "" },
+    { "key": "metaId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "1. Registrar nutricionista",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/auth/registrar",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Dr. Teste\",\n  \"email\": \"teste@nutriplan.com\",\n  \"senha\": \"senha12345\",\n  \"crn\": \"CRN-12345\"\n}"
+        }
+      }
+    },
+    {
+      "name": "2. Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const loginRes = pm.response.json();",
+              "if (loginRes.token) { pm.collectionVariables.set('token', loginRes.token); }"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"teste@nutriplan.com\",\n  \"senha\": \"senha12345\"\n}"
+        }
+      }
+    },
+    {
+      "name": "3. Meus dados (me)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/auth/me"
+      }
+    },
+    {
+      "name": "4. Criar paciente",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const pacienteRes = pm.response.json();",
+              "if (pacienteRes.paciente && pacienteRes.paciente.id) { pm.collectionVariables.set('pacienteId', pacienteRes.paciente.id); }"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/paciente",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Paciente Teste\",\n  \"idade\": 30,\n  \"sexo\": \"M\",\n  \"altura\": 175,\n  \"peso\": 80,\n  \"nivelAtividade\": \"MODERADO\",\n  \"objetivo\": \"HIPERTROFIA\",\n  \"condicoesMedicas\": \"\"\n}"
+        }
+      }
+    },
+    {
+      "name": "5. Listar pacientes",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/paciente"
+      }
+    },
+    {
+      "name": "6. Criar meta nutricional",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const metaRes = pm.response.json();",
+              "if (metaRes.id) { pm.collectionVariables.set('metaId', metaRes.id); }"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/metas",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"pacienteId\": \"{{pacienteId}}\",\n  \"caloriasTotal\": 2500,\n  \"carbPct\": 50,\n  \"protPct\": 25,\n  \"gordPct\": 25\n}"
+        }
+      }
+    },
+    {
+      "name": "7. Buscar alimentos da TACO",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": {
+          "raw": "{{baseUrl}}/alimentos-taco?search=frango",
+          "host": ["{{baseUrl}}"],
+          "path": ["alimentos-taco"],
+          "query": [{ "key": "search", "value": "frango" }]
+        }
+      }
+    },
+    {
+      "name": "8. Gerar dieta (precisa da ANTHROPIC_API_KEY)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/dieta",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"pacienteId\": \"{{pacienteId}}\",\n  \"metaId\": \"{{metaId}}\",\n  \"alimentos\": [\n    { \"nome\": \"Frango, peito, sem pele, grelhado\", \"categoria\": \"Proteínas\", \"tipo\": \"PREFERIDO\" }\n  ]\n}"
+        }
+      }
+    }
+  ]
+}

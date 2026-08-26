@@ -13,6 +13,9 @@ export const pacienteSchema = z.object({
     'EMAGRECIMENTO', 'HIPERTROFIA', 'MANUTENCAO', 'SAUDE_GERAL', 'PERFORMANCE',
   ]),
   condicoesMedicas: z.string().optional(),
+  consentimentoLgpd: z.literal(true, {
+    errorMap: () => ({ message: 'Confirme que possui autorização do paciente para tratar estes dados (LGPD).' }),
+  }),
 });
 
 export type PacienteDto = z.infer<typeof pacienteSchema>;

@@ -17,6 +17,9 @@ const schema = z.object({
   nivelAtividade: z.enum(['SEDENTARIO', 'LEVE', 'MODERADO', 'ATIVO', 'MUITO_ATIVO']),
   objetivo: z.enum(['EMAGRECIMENTO', 'HIPERTROFIA', 'MANUTENCAO', 'SAUDE_GERAL', 'PERFORMANCE']),
   condicoesMedicas: z.string().optional(),
+  consentimentoLgpd: z.boolean().refine((v) => v === true, {
+    message: 'É necessário confirmar a autorização do paciente para continuar.',
+  }),
 });
 
 type FormData = z.infer<typeof schema>;
@@ -54,6 +57,7 @@ export function PatientPage() {
       nivelAtividade: paciente.nivelAtividade,
       objetivo: paciente.objetivo,
       condicoesMedicas: paciente.condicoesMedicas || '',
+      consentimentoLgpd: paciente.consentimentoLgpd,
     } : {},
   });
 
@@ -173,6 +177,22 @@ export function PatientPage() {
               />
             </div>
           </div>
+        </div>
+
+        {/* Consentimento LGPD */}
+        <div className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-2xl p-6">
+          <label className="flex items-start gap-3 cursor-pointer">
+            <input
+              {...register('consentimentoLgpd')}
+              type="checkbox"
+              className="mt-0.5 accent-green-600"
+            />
+            <span className="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+              Confirmo que possuo autorização do paciente para tratar estes dados de saúde
+              nesta plataforma, conforme a Lei Geral de Proteção de Dados (LGPD).
+            </span>
+          </label>
+          {errors.consentimentoLgpd && <p className={errorCls}>{errors.consentimentoLgpd.message}</p>}
         </div>
 
         {/* Indicadores retornados */}

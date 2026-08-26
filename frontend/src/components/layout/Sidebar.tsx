@@ -36,6 +36,11 @@ const iconPlan = (
     <line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
   </svg>
 );
+const iconShield = (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+  </svg>
+);
 
 const navItems: NavItem[] = [
   { to: '/', label: 'Início', icon: iconHome },
@@ -43,6 +48,7 @@ const navItems: NavItem[] = [
   { to: '/metas', label: 'Metas Nutricionais', icon: iconTarget },
   { to: '/alimentos', label: 'Alimentos', icon: iconFood },
   { to: '/plano', label: 'Plano Alimentar', icon: iconPlan },
+  { to: '/pacientes', label: 'Meus Pacientes', icon: iconShield },
 ];
 
 interface Props {

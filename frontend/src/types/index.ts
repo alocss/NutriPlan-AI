@@ -29,6 +29,7 @@ export interface Paciente {
   nivelAtividade: NivelAtividade;
   objetivo: Objetivo;
   condicoesMedicas?: string;
+  consentimentoLgpd: boolean;
   criadoEm: string;
 }
 
@@ -41,6 +42,7 @@ export interface PacienteForm {
   nivelAtividade: NivelAtividade;
   objetivo: Objetivo;
   condicoesMedicas?: string;
+  consentimentoLgpd: boolean;
 }
 
 export interface Indicadores {

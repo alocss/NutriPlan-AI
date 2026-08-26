@@ -8,6 +8,7 @@ import { LoginPage } from './pages/LoginPage';
 import { RegisterPage } from './pages/RegisterPage';
 import { HomePage } from './pages/HomePage';
 import { PatientPage } from './pages/PatientPage';
+import { PatientsListPage } from './pages/PatientsListPage';
 import { GoalsPage } from './pages/GoalsPage';
 import { FoodsPage } from './pages/FoodsPage';
 import { PlanPage } from './pages/PlanPage';
@@ -51,6 +52,7 @@ function AppRoutes() {
       >
         <Route path="/" element={<HomePage />} />
         <Route path="/paciente" element={<PatientPage />} />
+        <Route path="/pacientes" element={<PatientsListPage />} />
         <Route path="/metas" element={<GoalsPage />} />
         <Route path="/alimentos" element={<FoodsPage />} />
         <Route path="/plano" element={<PlanPage />} />

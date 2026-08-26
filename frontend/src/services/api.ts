@@ -53,6 +53,8 @@ export const pacienteApi = {
   buscar: (id: string) => api.get(`/paciente/${id}`),
   atualizar: (id: string, data: object) => api.put(`/paciente/${id}`, data),
   desativar: (id: string) => api.delete(`/paciente/${id}`),
+  exportar: (id: string) => api.get(`/paciente/${id}/exportar`),
+  excluirDefinitivo: (id: string) => api.delete(`/paciente/${id}/excluir-definitivo`),
 };
 
 // ── Meta ───────────────────────────────────────────────────────

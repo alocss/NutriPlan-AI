@@ -10,3 +10,5 @@ pacienteRoutes.get('/', pacienteController.listar);
 pacienteRoutes.get('/:id', pacienteController.buscar);
 pacienteRoutes.put('/:id', pacienteController.atualizar);
 pacienteRoutes.delete('/:id', pacienteController.desativar);
+pacienteRoutes.get('/:id/exportar', pacienteController.exportar);
+pacienteRoutes.delete('/:id/excluir-definitivo', pacienteController.excluir);

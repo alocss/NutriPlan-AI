@@ -51,4 +51,19 @@ export const pacienteController = {
     await pacienteService.desativar(id, nutricionistaId);
     res.json({ mensagem: 'Paciente desativado com sucesso' });
   },
+
+  async exportar(req: Request, res: Response) {
+    const { id } = req.params;
+    const nutricionistaId = req.nutricionista!.id;
+    const dados = await pacienteService.exportarDados(id, nutricionistaId);
+    res.setHeader('Content-Disposition', `attachment; filename="paciente-${id}.json"`);
+    res.json(dados);
+  },
+
+  async excluir(req: Request, res: Response) {
+    const { id } = req.params;
+    const nutricionistaId = req.nutricionista!.id;
+    await pacienteService.excluirDefinitivamente(id, nutricionistaId);
+    res.json({ mensagem: 'Paciente e todos os dados vinculados foram excluídos permanentemente' });
+  },
 };

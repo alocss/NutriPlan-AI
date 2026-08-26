@@ -9,9 +9,6 @@ build/
 .env.local
 .env.*.local
 
-# Prisma
-backend/prisma/migrations/
-
 # Logs
 logs/
 *.log

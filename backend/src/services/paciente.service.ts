@@ -39,6 +39,26 @@ export class PacienteService {
     return prisma.paciente.update({ where: { id }, data: { ativo: false } });
   }
 
+  // Exporta todos os dados do paciente (direito de portabilidade — LGPD art. 18, V)
+  async exportarDados(id: string, nutricionistaId: string) {
+    const paciente = await prisma.paciente.findFirst({
+      where: { id, nutricionistaId },
+      include: {
+        metas: true,
+        planos: { include: { alimentos: true } },
+      },
+    });
+    if (!paciente) throw new AppError('Paciente não encontrado', 404);
+    return paciente;
+  }
+
+  // Apaga o paciente e todos os dados vinculados a ele (direito de eliminação — LGPD art. 18, VI)
+  async excluirDefinitivamente(id: string, nutricionistaId: string) {
+    const paciente = await prisma.paciente.findFirst({ where: { id, nutricionistaId } });
+    if (!paciente) throw new AppError('Paciente não encontrado', 404);
+    await prisma.paciente.delete({ where: { id } });
+  }
+
   // Calcula IMC e GET para retornar ao front
   calcularIndicadores(altura: number, peso: number, idade: number, sexo: string, nivelAtividade: string) {
     const imc = peso / Math.pow(altura / 100, 2);
