@@ -1,0 +1,803 @@
+[
+  {
+    "nome": "Frango, peito, sem pele, cru",
+    "categoria": "Proteínas",
+    "kcal": 119.2,
+    "carboidratos": 0,
+    "proteinas": 21.5,
+    "gorduras": 3,
+    "fibra": 0
+  },
+  {
+    "nome": "Frango, peito, sem pele, grelhado",
+    "categoria": "Proteínas",
+    "kcal": 159.2,
+    "carboidratos": 0,
+    "proteinas": 32,
+    "gorduras": 2.5,
+    "fibra": 0
+  },
+  {
+    "nome": "Frango, coxa, sem pele, crua",
+    "categoria": "Proteínas",
+    "kcal": 119.9,
+    "carboidratos": 0,
+    "proteinas": 17.8,
+    "gorduras": 4.9,
+    "fibra": 0
+  },
+  {
+    "nome": "Frango, coxa, com pele, assada",
+    "categoria": "Proteínas",
+    "kcal": 215.1,
+    "carboidratos": 0.1,
+    "proteinas": 28.5,
+    "gorduras": 10.4,
+    "fibra": 0
+  },
+  {
+    "nome": "Carne, bovina, patinho, sem gordura, cru",
+    "categoria": "Proteínas",
+    "kcal": 133.5,
+    "carboidratos": 0,
+    "proteinas": 21.7,
+    "gorduras": 4.5,
+    "fibra": 0
+  },
+  {
+    "nome": "Carne, bovina, patinho, sem gordura, grelhado",
+    "categoria": "Proteínas",
+    "kcal": 219.3,
+    "carboidratos": 0,
+    "proteinas": 35.9,
+    "gorduras": 7.3,
+    "fibra": 0
+  },
+  {
+    "nome": "Carne, bovina, picanha, sem gordura, crua",
+    "categoria": "Proteínas",
+    "kcal": 133.5,
+    "carboidratos": 0,
+    "proteinas": 21.3,
+    "gorduras": 4.7,
+    "fibra": 0
+  },
+  {
+    "nome": "Carne, bovina, acém, sem gordura, cru",
+    "categoria": "Proteínas",
+    "kcal": 144,
+    "carboidratos": 0,
+    "proteinas": 20.8,
+    "gorduras": 6.1,
+    "fibra": 0
+  },
+  {
+    "nome": "Carne, bovina, miolo de alcatra, sem gordura, cru",
+    "categoria": "Proteínas",
+    "kcal": 162.9,
+    "carboidratos": 0,
+    "proteinas": 21.6,
+    "gorduras": 7.8,
+    "fibra": 0
+  },
+  {
+    "nome": "Porco, lombo, cru",
+    "categoria": "Proteínas",
+    "kcal": 175.6,
+    "carboidratos": 0,
+    "proteinas": 22.6,
+    "gorduras": 8.8,
+    "fibra": 0
+  },
+  {
+    "nome": "Porco, pernil, assado",
+    "categoria": "Proteínas",
+    "kcal": 262.3,
+    "carboidratos": 0,
+    "proteinas": 32.1,
+    "gorduras": 13.9,
+    "fibra": 0
+  },
+  {
+    "nome": "Salmão, sem pele, fresco, cru",
+    "categoria": "Proteínas",
+    "kcal": 169.8,
+    "carboidratos": 0,
+    "proteinas": 19.3,
+    "gorduras": 9.7,
+    "fibra": 0
+  },
+  {
+    "nome": "Salmão, filé, com pele, fresco, grelhado",
+    "categoria": "Proteínas",
+    "kcal": 228.7,
+    "carboidratos": 0,
+    "proteinas": 23.9,
+    "gorduras": 14,
+    "fibra": 0
+  },
+  {
+    "nome": "Atum, fresco, cru",
+    "categoria": "Proteínas",
+    "kcal": 117.5,
+    "carboidratos": 0,
+    "proteinas": 25.7,
+    "gorduras": 0.9,
+    "fibra": 0
+  },
+  {
+    "nome": "Sardinha, inteira, crua",
+    "categoria": "Proteínas",
+    "kcal": 113.9,
+    "carboidratos": 0,
+    "proteinas": 21.1,
+    "gorduras": 2.7,
+    "fibra": 0
+  },
+  {
+    "nome": "Camarão, Rio Grande, grande, cru",
+    "categoria": "Proteínas",
+    "kcal": 47.2,
+    "carboidratos": 0,
+    "proteinas": 10,
+    "gorduras": 0.5,
+    "fibra": 0
+  },
+  {
+    "nome": "Ovo, de galinha, inteiro, cru",
+    "categoria": "Proteínas",
+    "kcal": 143.1,
+    "carboidratos": 1.6,
+    "proteinas": 13,
+    "gorduras": 8.9,
+    "fibra": 0
+  },
+  {
+    "nome": "Ovo, de galinha, inteiro, cozido",
+    "categoria": "Proteínas",
+    "kcal": 145.7,
+    "carboidratos": 0.6,
+    "proteinas": 13.3,
+    "gorduras": 9.5,
+    "fibra": 0
+  },
+  {
+    "nome": "Peru, congelado, assado",
+    "categoria": "Proteínas",
+    "kcal": 163.1,
+    "carboidratos": 0,
+    "proteinas": 26.2,
+    "gorduras": 5.7,
+    "fibra": 0
+  },
+  {
+    "nome": "Presunto, sem capa de gordura",
+    "categoria": "Proteínas",
+    "kcal": 93.7,
+    "carboidratos": 2.1,
+    "proteinas": 14.3,
+    "gorduras": 2.7,
+    "fibra": 0
+  },
+  {
+    "nome": "Arroz, integral, cozido",
+    "categoria": "Carboidratos",
+    "kcal": 123.5,
+    "carboidratos": 25.8,
+    "proteinas": 2.6,
+    "gorduras": 1,
+    "fibra": 2.7
+  },
+  {
+    "nome": "Arroz, tipo 1, cozido",
+    "categoria": "Carboidratos",
+    "kcal": 128.3,
+    "carboidratos": 28.1,
+    "proteinas": 2.5,
+    "gorduras": 0.2,
+    "fibra": 1.6
+  },
+  {
+    "nome": "Macarrão, trigo, cru",
+    "categoria": "Carboidratos",
+    "kcal": 371.1,
+    "carboidratos": 77.9,
+    "proteinas": 10,
+    "gorduras": 1.3,
+    "fibra": 2.9
+  },
+  {
+    "nome": "Pão, trigo, francês",
+    "categoria": "Carboidratos",
+    "kcal": 299.8,
+    "carboidratos": 58.6,
+    "proteinas": 8,
+    "gorduras": 3.1,
+    "fibra": 2.3
+  },
+  {
+    "nome": "Pão, trigo, forma, integral",
+    "categoria": "Carboidratos",
+    "kcal": 253.2,
+    "carboidratos": 49.9,
+    "proteinas": 9.4,
+    "gorduras": 3.7,
+    "fibra": 6.9
+  },
+  {
+    "nome": "Aveia, flocos, crua",
+    "categoria": "Carboidratos",
+    "kcal": 393.8,
+    "carboidratos": 66.6,
+    "proteinas": 13.9,
+    "gorduras": 8.5,
+    "fibra": 9.1
+  },
+  {
+    "nome": "Batata, inglesa, cozida",
+    "categoria": "Carboidratos",
+    "kcal": 51.6,
+    "carboidratos": 11.9,
+    "proteinas": 1.2,
+    "gorduras": 0,
+    "fibra": 1.3
+  },
+  {
+    "nome": "Batata, doce, cozida",
+    "categoria": "Carboidratos",
+    "kcal": 76.8,
+    "carboidratos": 18.4,
+    "proteinas": 0.6,
+    "gorduras": 0.1,
+    "fibra": 2.2
+  },
+  {
+    "nome": "Batata, baroa, cozida",
+    "categoria": "Carboidratos",
+    "kcal": 80.1,
+    "carboidratos": 18.9,
+    "proteinas": 0.9,
+    "gorduras": 0.2,
+    "fibra": 1.8
+  },
+  {
+    "nome": "Mandioca, cozida",
+    "categoria": "Carboidratos",
+    "kcal": 125.4,
+    "carboidratos": 30.1,
+    "proteinas": 0.6,
+    "gorduras": 0.3,
+    "fibra": 1.6
+  },
+  {
+    "nome": "Cereais, milho, flocos, sem sal",
+    "categoria": "Carboidratos",
+    "kcal": 363.3,
+    "carboidratos": 80.4,
+    "proteinas": 6.9,
+    "gorduras": 1.2,
+    "fibra": 1.8
+  },
+  {
+    "nome": "Farinha, de mandioca, crua",
+    "categoria": "Carboidratos",
+    "kcal": 360.9,
+    "carboidratos": 87.9,
+    "proteinas": 1.6,
+    "gorduras": 0.3,
+    "fibra": 6.4
+  },
+  {
+    "nome": "Tapioca, com manteiga",
+    "categoria": "Carboidratos",
+    "kcal": 347.8,
+    "carboidratos": 63.6,
+    "proteinas": 0.1,
+    "gorduras": 10.9,
+    "fibra": 0
+  },
+  {
+    "nome": "Cuscuz, de milho, cozido com sal",
+    "categoria": "Carboidratos",
+    "kcal": 113.5,
+    "carboidratos": 25.3,
+    "proteinas": 2.2,
+    "gorduras": 0.7,
+    "fibra": 2.1
+  },
+  {
+    "nome": "Feijão, carioca, cozido",
+    "categoria": "Leguminosas",
+    "kcal": 76.4,
+    "carboidratos": 13.6,
+    "proteinas": 4.8,
+    "gorduras": 0.5,
+    "fibra": 8.5
+  },
+  {
+    "nome": "Feijão, preto, cozido",
+    "categoria": "Leguminosas",
+    "kcal": 77,
+    "carboidratos": 14,
+    "proteinas": 4.5,
+    "gorduras": 0.5,
+    "fibra": 8.4
+  },
+  {
+    "nome": "Feijão, fradinho, cozido",
+    "categoria": "Leguminosas",
+    "kcal": 78,
+    "carboidratos": 13.5,
+    "proteinas": 5.1,
+    "gorduras": 0.6,
+    "fibra": 7.5
+  },
+  {
+    "nome": "Lentilha, crua",
+    "categoria": "Leguminosas",
+    "kcal": 339.1,
+    "carboidratos": 62,
+    "proteinas": 23.2,
+    "gorduras": 0.8,
+    "fibra": 16.9
+  },
+  {
+    "nome": "Grão-de-bico, cru",
+    "categoria": "Leguminosas",
+    "kcal": 354.7,
+    "carboidratos": 57.9,
+    "proteinas": 21.2,
+    "gorduras": 5.4,
+    "fibra": 12.4
+  },
+  {
+    "nome": "Ervilha, em vagem",
+    "categoria": "Leguminosas",
+    "kcal": 88.1,
+    "carboidratos": 14.2,
+    "proteinas": 7.5,
+    "gorduras": 0.5,
+    "fibra": 9.7
+  },
+  {
+    "nome": "Brócolis, cozido",
+    "categoria": "Vegetais",
+    "kcal": 24.6,
+    "carboidratos": 4.4,
+    "proteinas": 2.1,
+    "gorduras": 0.5,
+    "fibra": 3.4
+  },
+  {
+    "nome": "Couve, manteiga, refogada",
+    "categoria": "Vegetais",
+    "kcal": 90.3,
+    "carboidratos": 8.7,
+    "proteinas": 1.7,
+    "gorduras": 6.6,
+    "fibra": 5.7
+  },
+  {
+    "nome": "Espinafre, Nova Zelândia, refogado",
+    "categoria": "Vegetais",
+    "kcal": 67.3,
+    "carboidratos": 4.2,
+    "proteinas": 2.7,
+    "gorduras": 5.4,
+    "fibra": 2.5
+  },
+  {
+    "nome": "Cenoura, crua",
+    "categoria": "Vegetais",
+    "kcal": 34.1,
+    "carboidratos": 7.7,
+    "proteinas": 1.3,
+    "gorduras": 0.2,
+    "fibra": 3.2
+  },
+  {
+    "nome": "Cenoura, cozida",
+    "categoria": "Vegetais",
+    "kcal": 29.9,
+    "carboidratos": 6.7,
+    "proteinas": 0.8,
+    "gorduras": 0.2,
+    "fibra": 2.6
+  },
+  {
+    "nome": "Tomate, salada",
+    "categoria": "Vegetais",
+    "kcal": 20.5,
+    "carboidratos": 5.1,
+    "proteinas": 0.8,
+    "gorduras": 0,
+    "fibra": 2.3
+  },
+  {
+    "nome": "Alface, crespa, crua",
+    "categoria": "Vegetais",
+    "kcal": 10.7,
+    "carboidratos": 1.7,
+    "proteinas": 1.3,
+    "gorduras": 0.2,
+    "fibra": 1.8
+  },
+  {
+    "nome": "Pepino, cru",
+    "categoria": "Vegetais",
+    "kcal": 9.5,
+    "carboidratos": 2,
+    "proteinas": 0.9,
+    "gorduras": 0,
+    "fibra": 1.1
+  },
+  {
+    "nome": "Abobrinha, italiana, cozida",
+    "categoria": "Vegetais",
+    "kcal": 15,
+    "carboidratos": 3,
+    "proteinas": 1.1,
+    "gorduras": 0.2,
+    "fibra": 1.6
+  },
+  {
+    "nome": "Berinjela, cozida",
+    "categoria": "Vegetais",
+    "kcal": 18.8,
+    "carboidratos": 4.5,
+    "proteinas": 0.7,
+    "gorduras": 0.1,
+    "fibra": 2.5
+  },
+  {
+    "nome": "Pimentão, vermelho, cru",
+    "categoria": "Vegetais",
+    "kcal": 23.3,
+    "carboidratos": 5.5,
+    "proteinas": 1,
+    "gorduras": 0.1,
+    "fibra": 1.6
+  },
+  {
+    "nome": "Beterraba, cozida",
+    "categoria": "Vegetais",
+    "kcal": 32.2,
+    "carboidratos": 7.2,
+    "proteinas": 1.3,
+    "gorduras": 0.1,
+    "fibra": 1.9
+  },
+  {
+    "nome": "Repolho, branco, cru",
+    "categoria": "Vegetais",
+    "kcal": 17.1,
+    "carboidratos": 3.9,
+    "proteinas": 0.9,
+    "gorduras": 0.1,
+    "fibra": 1.9
+  },
+  {
+    "nome": "Couve-flor, cozida",
+    "categoria": "Vegetais",
+    "kcal": 19.1,
+    "carboidratos": 3.9,
+    "proteinas": 1.2,
+    "gorduras": 0.3,
+    "fibra": 2.1
+  },
+  {
+    "nome": "Chuchu, cozido",
+    "categoria": "Vegetais",
+    "kcal": 18.5,
+    "carboidratos": 4.8,
+    "proteinas": 0.4,
+    "gorduras": 0,
+    "fibra": 1
+  },
+  {
+    "nome": "Vagem, crua",
+    "categoria": "Vegetais",
+    "kcal": 24.9,
+    "carboidratos": 5.3,
+    "proteinas": 1.8,
+    "gorduras": 0.2,
+    "fibra": 2.4
+  },
+  {
+    "nome": "Cebola, crua",
+    "categoria": "Vegetais",
+    "kcal": 39.4,
+    "carboidratos": 8.9,
+    "proteinas": 1.7,
+    "gorduras": 0.1,
+    "fibra": 2.2
+  },
+  {
+    "nome": "Alho, cru",
+    "categoria": "Vegetais",
+    "kcal": 113.1,
+    "carboidratos": 23.9,
+    "proteinas": 7,
+    "gorduras": 0.2,
+    "fibra": 4.3
+  },
+  {
+    "nome": "Banana, prata, crua",
+    "categoria": "Frutas",
+    "kcal": 98.2,
+    "carboidratos": 26,
+    "proteinas": 1.3,
+    "gorduras": 0.1,
+    "fibra": 2
+  },
+  {
+    "nome": "Banana, nanica, crua",
+    "categoria": "Frutas",
+    "kcal": 91.5,
+    "carboidratos": 23.8,
+    "proteinas": 1.4,
+    "gorduras": 0.1,
+    "fibra": 1.9
+  },
+  {
+    "nome": "Maçã, Fuji, com casca, crua",
+    "categoria": "Frutas",
+    "kcal": 55.5,
+    "carboidratos": 15.2,
+    "proteinas": 0.3,
+    "gorduras": 0,
+    "fibra": 1.3
+  },
+  {
+    "nome": "Laranja, baía, crua",
+    "categoria": "Frutas",
+    "kcal": 45.4,
+    "carboidratos": 11.5,
+    "proteinas": 1,
+    "gorduras": 0.1,
+    "fibra": 1.1
+  },
+  {
+    "nome": "Mamão, Papaia, cru",
+    "categoria": "Frutas",
+    "kcal": 40.2,
+    "carboidratos": 10.4,
+    "proteinas": 0.5,
+    "gorduras": 0.1,
+    "fibra": 1
+  },
+  {
+    "nome": "Manga, Tommy Atkins, crua",
+    "categoria": "Frutas",
+    "kcal": 50.7,
+    "carboidratos": 12.8,
+    "proteinas": 0.9,
+    "gorduras": 0.2,
+    "fibra": 2.1
+  },
+  {
+    "nome": "Abacaxi, cru",
+    "categoria": "Frutas",
+    "kcal": 48.3,
+    "carboidratos": 12.3,
+    "proteinas": 0.9,
+    "gorduras": 0.1,
+    "fibra": 1
+  },
+  {
+    "nome": "Morango, cru",
+    "categoria": "Frutas",
+    "kcal": 30.1,
+    "carboidratos": 6.8,
+    "proteinas": 0.9,
+    "gorduras": 0.3,
+    "fibra": 1.7
+  },
+  {
+    "nome": "Uva, Itália, crua",
+    "categoria": "Frutas",
+    "kcal": 52.9,
+    "carboidratos": 13.6,
+    "proteinas": 0.7,
+    "gorduras": 0.2,
+    "fibra": 0.9
+  },
+  {
+    "nome": "Melancia, crua",
+    "categoria": "Frutas",
+    "kcal": 32.6,
+    "carboidratos": 8.1,
+    "proteinas": 0.9,
+    "gorduras": 0,
+    "fibra": 0.1
+  },
+  {
+    "nome": "Melão, cru",
+    "categoria": "Frutas",
+    "kcal": 29.4,
+    "carboidratos": 7.5,
+    "proteinas": 0.7,
+    "gorduras": 0,
+    "fibra": 0.3
+  },
+  {
+    "nome": "Pêra, Williams, crua",
+    "categoria": "Frutas",
+    "kcal": 53.3,
+    "carboidratos": 14,
+    "proteinas": 0.6,
+    "gorduras": 0.1,
+    "fibra": 3
+  },
+  {
+    "nome": "Abacate, cru",
+    "categoria": "Frutas",
+    "kcal": 96.2,
+    "carboidratos": 6,
+    "proteinas": 1.2,
+    "gorduras": 8.4,
+    "fibra": 6.3
+  },
+  {
+    "nome": "Limão, tahiti, cru",
+    "categoria": "Frutas",
+    "kcal": 31.8,
+    "carboidratos": 11.1,
+    "proteinas": 0.9,
+    "gorduras": 0.1,
+    "fibra": 1.2
+  },
+  {
+    "nome": "Tangerina, Poncã, crua",
+    "categoria": "Frutas",
+    "kcal": 37.8,
+    "carboidratos": 9.6,
+    "proteinas": 0.8,
+    "gorduras": 0.1,
+    "fibra": 0.9
+  },
+  {
+    "nome": "Goiaba, vermelha, com casca, crua",
+    "categoria": "Frutas",
+    "kcal": 54.2,
+    "carboidratos": 13,
+    "proteinas": 1.1,
+    "gorduras": 0.4,
+    "fibra": 6.2
+  },
+  {
+    "nome": "Leite, de vaca, desnatado, pó",
+    "categoria": "Laticínios",
+    "kcal": 361.6,
+    "carboidratos": 53,
+    "proteinas": 34.7,
+    "gorduras": 0.9,
+    "fibra": 0
+  },
+  {
+    "nome": "Iogurte, natural",
+    "categoria": "Laticínios",
+    "kcal": 51.5,
+    "carboidratos": 1.9,
+    "proteinas": 4.1,
+    "gorduras": 3,
+    "fibra": 0
+  },
+  {
+    "nome": "Iogurte, natural, desnatado",
+    "categoria": "Laticínios",
+    "kcal": 41.5,
+    "carboidratos": 5.8,
+    "proteinas": 3.8,
+    "gorduras": 0.3,
+    "fibra": 0
+  },
+  {
+    "nome": "Queijo, minas, frescal",
+    "categoria": "Laticínios",
+    "kcal": 264.3,
+    "carboidratos": 3.2,
+    "proteinas": 17.4,
+    "gorduras": 20.2,
+    "fibra": 0
+  },
+  {
+    "nome": "Queijo, mozarela",
+    "categoria": "Laticínios",
+    "kcal": 329.9,
+    "carboidratos": 3,
+    "proteinas": 22.6,
+    "gorduras": 25.2,
+    "fibra": 0
+  },
+  {
+    "nome": "Queijo, ricota",
+    "categoria": "Laticínios",
+    "kcal": 139.7,
+    "carboidratos": 3.8,
+    "proteinas": 12.6,
+    "gorduras": 8.1,
+    "fibra": 0
+  },
+  {
+    "nome": "Manteiga, com sal",
+    "categoria": "Laticínios",
+    "kcal": 726,
+    "carboidratos": 0.1,
+    "proteinas": 0.4,
+    "gorduras": 82.4,
+    "fibra": 0
+  },
+  {
+    "nome": "Azeite, de oliva, extra virgem",
+    "categoria": "Gorduras",
+    "kcal": 884,
+    "carboidratos": 0,
+    "proteinas": 0,
+    "gorduras": 100,
+    "fibra": 0
+  },
+  {
+    "nome": "Óleo, de soja",
+    "categoria": "Gorduras",
+    "kcal": 884,
+    "carboidratos": 0,
+    "proteinas": 0,
+    "gorduras": 100,
+    "fibra": 0
+  },
+  {
+    "nome": "Castanha-do-Brasil, crua",
+    "categoria": "Gorduras",
+    "kcal": 643,
+    "carboidratos": 15.1,
+    "proteinas": 14.5,
+    "gorduras": 63.5,
+    "fibra": 7.9
+  },
+  {
+    "nome": "Castanha-de-caju, torrada, salgada",
+    "categoria": "Gorduras",
+    "kcal": 570.2,
+    "carboidratos": 29.1,
+    "proteinas": 18.5,
+    "gorduras": 46.3,
+    "fibra": 3.7
+  },
+  {
+    "nome": "Amêndoa, torrada, salgada",
+    "categoria": "Gorduras",
+    "kcal": 580.7,
+    "carboidratos": 29.5,
+    "proteinas": 18.6,
+    "gorduras": 47.3,
+    "fibra": 11.6
+  },
+  {
+    "nome": "Amendoim, grão, cru",
+    "categoria": "Gorduras",
+    "kcal": 544.1,
+    "carboidratos": 20.3,
+    "proteinas": 27.2,
+    "gorduras": 43.9,
+    "fibra": 8
+  },
+  {
+    "nome": "Noz, crua",
+    "categoria": "Gorduras",
+    "kcal": 620.1,
+    "carboidratos": 18.4,
+    "proteinas": 14,
+    "gorduras": 59.4,
+    "fibra": 7.2
+  },
+  {
+    "nome": "Linhaça, semente",
+    "categoria": "Gorduras",
+    "kcal": 495.1,
+    "carboidratos": 43.3,
+    "proteinas": 14.1,
+    "gorduras": 32.3,
+    "fibra": 33.5
+  }
+]

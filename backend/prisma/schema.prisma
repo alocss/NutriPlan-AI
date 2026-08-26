@@ -1,0 +1,160 @@
+// Prisma Schema - NutriPlan AI
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ── Nutricionista (usuário autenticado) ──────────────────────
+model Nutricionista {
+  id         String    @id @default(cuid())
+  nome       String
+  email      String    @unique
+  senha      String
+  crn        String?   @unique
+  ativo      Boolean   @default(true)
+  criadoEm   DateTime  @default(now())
+  atualizadoEm DateTime @updatedAt
+
+  pacientes  Paciente[]
+
+  @@map("nutricionistas")
+}
+
+// ── Paciente ─────────────────────────────────────────────────
+model Paciente {
+  id               String         @id @default(cuid())
+  nome             String
+  idade            Int
+  sexo             Sexo
+  altura           Float          // cm
+  peso             Float          // kg
+  nivelAtividade   NivelAtividade
+  objetivo         Objetivo
+  condicoesMedicas String?
+  ativo            Boolean        @default(true)
+  criadoEm         DateTime       @default(now())
+  atualizadoEm     DateTime       @updatedAt
+
+  nutricionistaId  String
+  nutricionista    Nutricionista  @relation(fields: [nutricionistaId], references: [id])
+
+  metas            MetaNutricional[]
+  planos           PlanoAlimentar[]
+
+  @@map("pacientes")
+}
+
+// ── Meta Nutricional ─────────────────────────────────────────
+model MetaNutricional {
+  id               String    @id @default(cuid())
+  caloriasTotal    Int
+  carbPct          Float     // %
+  protPct          Float     // %
+  gordPct          Float     // %
+  distribuicaoPorRefeicao Json?   // { "cafe": 400, "almoco": 700, ... }
+  criadoEm         DateTime  @default(now())
+  atualizadoEm     DateTime  @updatedAt
+
+  pacienteId       String
+  paciente         Paciente  @relation(fields: [pacienteId], references: [id])
+
+  planos           PlanoAlimentar[]
+
+  @@map("metas_nutricionais")
+}
+
+// ── Alimentos Selecionados ────────────────────────────────────
+model AlimentoSelecionado {
+  id           String   @id @default(cuid())
+  nome         String
+  categoria    String
+  tipo         TipoAlimento  @default(PREFERIDO)
+  criadoEm     DateTime @default(now())
+
+  planoId      String
+  plano        PlanoAlimentar @relation(fields: [planoId], references: [id])
+
+  tacoId       String?
+  taco         AlimentoTaco? @relation(fields: [tacoId], references: [id])
+
+  @@map("alimentos_selecionados")
+}
+
+// ── Tabela TACO (referência nutricional por 100g) ──────────────
+model AlimentoTaco {
+  id           String   @id @default(cuid())
+  nome         String   @unique
+  categoria    String
+  kcal         Float
+  carboidratos Float
+  proteinas    Float
+  gorduras     Float
+  fibra        Float    @default(0)
+  criadoEm     DateTime @default(now())
+
+  selecionados AlimentoSelecionado[]
+
+  @@map("alimentos_taco")
+}
+
+// ── Plano Alimentar ───────────────────────────────────────────
+model PlanoAlimentar {
+  id               String    @id @default(cuid())
+  status           StatusPlano @default(RASCUNHO)
+  preferencias     String?
+  restricoes       String?
+  promptEnviado    String?   @db.Text
+  respostaIA       Json      // estrutura completa retornada pelo Claude
+  caloriasTotal    Int
+  observacoes      String?
+  criadoEm         DateTime  @default(now())
+  atualizadoEm     DateTime  @updatedAt
+
+  pacienteId       String
+  paciente         Paciente  @relation(fields: [pacienteId], references: [id])
+
+  metaId           String
+  meta             MetaNutricional @relation(fields: [metaId], references: [id])
+
+  alimentos        AlimentoSelecionado[]
+
+  @@map("planos_alimentares")
+}
+
+// ── Enums ─────────────────────────────────────────────────────
+enum Sexo {
+  M
+  F
+}
+
+enum NivelAtividade {
+  SEDENTARIO
+  LEVE
+  MODERADO
+  ATIVO
+  MUITO_ATIVO
+}
+
+enum Objetivo {
+  EMAGRECIMENTO
+  HIPERTROFIA
+  MANUTENCAO
+  SAUDE_GERAL
+  PERFORMANCE
+}
+
+enum TipoAlimento {
+  PREFERIDO
+  RESTRITO
+}
+
+enum StatusPlano {
+  RASCUNHO
+  GERADO
+  APROVADO
+  EXPORTADO
+}

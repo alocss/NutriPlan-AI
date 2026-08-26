@@ -1,0 +1,29 @@
+# Node
+node_modules/
+dist/
+build/
+.npm
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Prisma
+backend/prisma/migrations/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker volumes
+postgres-data/
